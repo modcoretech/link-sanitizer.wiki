@@ -4,10 +4,9 @@ Have questions, feedback, or just want to say hello? We'd love to hear from you!
 
 ## How to Reach Us
 
-You can contact the Link Sanitizer team in a couple of ways:
+You can contact the Link Sanitizer team:
 
 * **Email:** Send us an email at NGDE@WEB.DE. We'll do our best to get back to you as soon as possible.
-* **Contact Form:** You can also use the contact form on our website: [nitraglobal.wixsite.com/nitra-global/contact](nitraglobal.wixsite.com/nitra-global/contact)
 
 ## What to Include in Your Message
 
